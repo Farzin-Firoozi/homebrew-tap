@@ -1,6 +1,6 @@
 cask "oh-my-dock" do
-  version "0.2.0"
-  sha256 "83caa4f71e09380c869c793f16835ca944bf60edff312da7453fdf2a50511858"
+  version "0.4.0"
+  sha256 "4251613fe5fae153e6ad7b8a8eaa1d798ba1a86f3ed341b33b4c688a4e2dfb83"
 
   url "https://github.com/Farzin-Firoozi/oh-my-dock/releases/download/v#{version}/OhMyDock-#{version}.zip"
   name "oh-my-dock"
